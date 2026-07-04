@@ -1,0 +1,13 @@
+google-generativeai
+easyocr
+opencv-python
+numpy
+python-dotenv
+transformers
+torch
+fastapi
+uvicorn
+python-multipart
+pandas
+Pillow
+openpyxl
